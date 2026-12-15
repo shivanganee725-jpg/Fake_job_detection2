@@ -16,7 +16,7 @@ st.set_page_config(
 )
 
 BASE_DIR = Path(__file__).resolve().parent
-MODEL_PATH = BASE_DIR / "fake_job_model.pkl"
+MODEL_PATH = BASE_DIR / "fake_job_model(2).pkl"
 VECTORIZER_PATH = BASE_DIR / "fake_job_vectorizer.pkl"
 SCALER_PATH = BASE_DIR / "fake_job_scaler.pkl"
 
